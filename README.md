@@ -12,7 +12,7 @@ A lightweight, open-source ad blocker for Google Chrome, built with Manifest V3.
 ## Installation (for development)
 1. Download or clone this repository:
    ```bash
-   git clone https://github.com/<your-username>/adshield.git
+   git clone https://github.com/8BAMbal/adshield.git
    ```
 2. Open `chrome://extensions` in Chrome.
 3. Turn on **Developer mode** (top right).
